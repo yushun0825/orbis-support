@@ -27,22 +27,39 @@
 <body>
 <main>
   <div class="mark">ORBIS</div>
-  <p class="lead">公開されている軌道上の物体(人工衛星・ロケット上段・デブリ 約 18,000 件)を、地球儀の上にいまの位置で描く iPhone アプリ。</p>
+  <p class="lead">登録した場所を衛星写真で見守る iPhone アプリ。警報・地震・雨・災害の想定・昔の写真も、場所ごとに 1 つのページで表示します。</p>
 
   <h2>お問い合わせ</h2>
   <p>不具合のご報告、ご要望、ご質問は下記までメールでお送りください。</p>
   <p><a href="mailto:fields_sane_7i@icloud.com">fields_sane_7i@icloud.com</a></p>
   <p class="en">Contact: fields_sane_7i@icloud.com</p>
 
-  <h2>よくある質問</h2>
-  <p><strong>位置はどのくらい正確ですか？</strong><br>米宇宙軍が公開する軌道要素を CelesTrak から取得し、SGP4/SDP4 という標準の方式で計算しています。軌道要素の時刻から離れるほど誤差が増え、数日で数 km〜数十 km ほどになります。</p>
-  <p><strong>すべての衛星が表示されますか？</strong><br>軌道要素が公開されている物体だけです。非公開の物体は含まれません。</p>
-  <p><strong>データはいつ更新されますか？</strong><br>CelesTrak の決まりに従い、2 時間に 1 回まで取得します。取得できないときはアプリ内の控えから表示します。</p>
-  <p><strong>「見える」通過とは？</strong><br>衛星が日に照らされ、空が暗く(太陽が地平線の 6° 以上下)、仰角が 10° 以上ある時間です。</p>
-  <p><strong>宇宙天気の値はどこから？</strong><br>米国海洋大気庁(NOAA)宇宙天気予報センターの公開データです。</p>
+  <h2>よくある質問:場所と写真</h2>
+  <p><strong>写真はどのくらいの間隔で届きますか？</strong><br>ヨーロッパの衛星 Sentinel-2 が撮影した日に届きます。間隔は場所によって異なり、日本ではおおむね 5 日以内です。雲で地面が見えない日の写真は除きます。</p>
+  <p><strong>建物は見えますか？</strong><br>1 画素が 10 m のため、大きな建物や道路の形までは分かりますが、建物や人の細部は写りません。昔の空中写真(国内)は、建物まで見えるものがあります。</p>
+  <p><strong>写真が表示されません。</strong><br>写真は提供元から端末が直接取り寄せます。通信の状態を確かめ、しばらくしてから開き直してください。提供元の都合で、一時的に取り寄せられないことがあります。</p>
+  <p><strong>「次の撮影」の時刻はどのように決めていますか？</strong><br>衛星の軌道と、撮影する幅から計算しています。実際に撮影されるかどうかは、衛星の運用によって変わります。</p>
+  <p><strong>海外の場所も登録できますか？</strong><br>登録できます。警報・雨・災害の想定・避難場所・昔の空中写真は国内の場所だけに対応しています。海外の昔の写真は Landsat(1984 年から)を使います。</p>
 
-  <h2>出典</h2>
+  <h2>よくある質問:警報と通知</h2>
+  <p><strong>警報はすぐに届きますか？</strong><br>端末がときどき確かめて知らせるため、発表と同時に届くとは限りません。避難の判断には、自治体と気象庁の情報を使ってください。</p>
+  <p><strong>通知が届きません。</strong><br>設定アプリの「ORBIS」で、通知と「アプリのバックグラウンド更新」が許可されているかを確かめてください。</p>
+
+  <h2>よくある質問:衛星</h2>
+  <p><strong>衛星の位置はどのくらい正確ですか？</strong><br>米宇宙軍が公開する軌道要素を CelesTrak から取得し、SGP4/SDP4 という標準の方式で計算しています。軌道要素の時刻から離れるほど誤差が増え、数日で数 km〜数十 km ほどになります。</p>
+  <p><strong>すべての衛星が表示されますか？</strong><br>軌道要素が公開されている物体だけです。非公開の物体は含まれません。</p>
+  <p><strong>「見える」通過とは？</strong><br>衛星が日に照らされ、空が暗く(太陽が地平線の 6° 以上下)、仰角が 10° 以上ある時間です。</p>
+
+  <h2>写真とデータの提供元</h2>
   <ul>
+    <li>衛星写真とレーダー: <a href="https://dataspace.copernicus.eu/">Copernicus Sentinel-2 / Sentinel-1</a>(Contains modified Copernicus Sentinel data)</li>
+    <li>海外の昔の写真: <a href="https://www.usgs.gov/landsat-missions">Landsat</a>(Landsat images courtesy of the U.S. Geological Survey)</li>
+    <li>写真の一覧: <a href="https://element84.com/earth-search/">Earth Search(Element 84)</a>、<a href="https://planetarycomputer.microsoft.com/">Microsoft Planetary Computer</a></li>
+    <li>空中写真・標高・住所・避難場所: <a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>(ORBIS で範囲を切り出し、つなげています)</li>
+    <li>災害の想定: <a href="https://disaportal.gsi.go.jp/">ハザードマップポータルサイト</a>(国土交通省・国土地理院)</li>
+    <li>警報・地震・雨: <a href="https://www.jma.go.jp/">気象庁</a>(ORBIS で場所ごとにまとめています)</li>
+    <li>地球の雲・雨・海の温度: <a href="https://www.earthdata.nasa.gov/">NASA Worldview Snapshots</a></li>
+    <li>世界の災害: <a href="https://www.gdacs.org/">GDACS</a>、<a href="https://earthquake.usgs.gov/">USGS Earthquake Hazards Program</a>、<a href="https://www.earthdata.nasa.gov/firms">NASA FIRMS</a></li>
     <li>軌道要素: <a href="https://celestrak.org/">CelesTrak</a>(米宇宙軍の公開データ)</li>
     <li>宇宙天気: <a href="https://www.swpc.noaa.gov/">NOAA Space Weather Prediction Center</a></li>
     <li>地球の画像: <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a>(CC BY 4.0)</li>
